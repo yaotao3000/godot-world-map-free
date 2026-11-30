@@ -25,6 +25,10 @@ Use a `TextureRect` for the map and a `Button` for each location. Store marker p
 
 [Try the four clickable markers and copy the GDScript](https://small-hours-assets.vercel.app/guides/godot-map-markers?utm_source=github_map_marker_setup). The guide includes a separate Godot 4.6 project and four free PNG icons.
 
+## Let players place, name and save their own pins
+
+[Get the free Godot 4.6 pin workshop and integration guide](https://small-hours-assets.vercel.app/guides/godot-map-markers?utm_source=github_map_marker_setup#place-and-save-map-pins). In the sample ZIP, import `map-pin-workshop/project.godot`. Choose an icon, enter a name and click the map. Save two pins, quit and run the game again to restore their names and positions. The four-icon project includes the GDScript scene so you can bring the same interaction into your own game.
+
 ## Filter map markers by category
 
 [Open the category filter in the free four-marker example](https://small-hours-assets.vercel.app/guides/godot-map-markers?utm_source=github_map_marker_setup#filter-map-markers-by-category). Choose **Camp** to show only Pine Camp, then **Waypoint** to show East Gate. If a selected marker disappears, the details panel switches to a visible place.
