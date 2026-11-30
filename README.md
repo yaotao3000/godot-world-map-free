@@ -25,6 +25,12 @@ Use a `TextureRect` for the map and a `Button` for each location. Store marker p
 
 [Try the four clickable markers and copy the GDScript](https://small-hours-assets.vercel.app/guides/godot-map-markers?utm_source=github_map_marker_setup). The guide includes a separate Godot 4.6 project and four free PNG icons.
 
+## Filter map markers by category
+
+[Open the category filter in the free four-marker example](https://small-hours-assets.vercel.app/guides/godot-map-markers?utm_source=github_map_marker_setup#filter-map-markers-by-category). Choose **Camp** to show only Pine Camp, then **Waypoint** to show East Gate. If a selected marker disappears, the details panel switches to a visible place.
+
+To add a merchant filter in that Godot 4.6 project, add `"Merchant"` to the filter options in `_ready()` in `map.gd`. River Trader already uses that category. The bridge-pass project above is a separate example.
+
 ## Add a route to East Gate
 
 The free project starts with a locked gate. Try the following in a copy of the project.
