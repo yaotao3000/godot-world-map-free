@@ -4,6 +4,7 @@ Alder Valley is a free, editable Godot 4.6 project. Select a map marker, show a 
 
 | Example | Run it in Godot 4.6 |
 | --- | --- |
+| **River chart** | Open [the fourth-destination scene](examples/west_ferry.tscn) from this repository and press F6. Select West Ferry, collect the bridge pass at Pine Camp and unlock East Gate. |
 | **Bridge-pass map** | [Download the bridge-pass ZIP](https://github.com/yaotao3000/godot-world-map-free/releases/download/v1.0.0/small-hours-godot-bridge-pass-free-project.zip). Press F5, take the pass at Pine Camp, then select East Gate. |
 | **Basic map** | [Download the basic map ZIP](https://github.com/yaotao3000/godot-world-map-free/releases/download/v1.0.0/small-hours-godot-world-map-free-project.zip). Press F5 to select locations and preview the six-tile route to Pine Camp. |
 
@@ -18,6 +19,12 @@ For the basic map, import `project.godot` in Godot 4.6 and press F5. Select Pine
 ## Bring it into your own game
 
 Copy `world_map.tscn`, `world_map.gd`, `world_map.json` and `art/` into a new 2D project at its root. Open the scene and press F6. Point `background` in `world_map.json` at your own map image in `art/`. Keep the 640 × 384 logical canvas and update each center in `position` using coordinates measured from the top left. Keep route tile centers 64 pixels apart for seamless joins. Edit location names and details in JSON. Add a destination route by mapping its ID under `routes`, using the supplied tile names or extra tiles from the Map Route Tiles pack. A location without a route entry still shows its details.
+
+## Replace the map background
+
+The original valley and the river chart use the same scene with different JSON layouts. Copy the map files and art folder into your project. Duplicate [world_map_ferry.json](world_map_ferry.json), change the background filename and assign the JSON to the scene’s Layout field. The guide shows how to move the ferry and keep the five-tile bridge quest working.
+
+[Try both layouts and download the free starter](https://small-hours-assets.vercel.app/guides/godot-world-map-custom-marker?utm_source=github_free_world_map&utm_campaign=river_chart#replace-world-map). For more destination art, the separate [Exploration Map Markers pack](https://yaotao3000.itch.io/exploration-map-markers) includes 16 designs.
 
 ## Add clickable markers to your own 2D map
 

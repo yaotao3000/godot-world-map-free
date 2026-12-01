@@ -4,8 +4,8 @@ const MAP_ORIGIN := Vector2(24, 112)
 const INK := Color("#f2f4ec")
 const MUTED := Color("#aec2b9")
 const GOLD := Color("#ffd488")
-const ART := "res://art/"
-const DATA := preload("res://world_map.json")
+@export var layout: JSON = preload("world_map.json")
+var art_dir: String
 
 var map_data: Dictionary
 var map_texture: Texture2D
@@ -19,15 +19,16 @@ var detail_label: Label
 
 
 func _ready() -> void:
-	map_data = DATA.data
-	map_texture = load(ART + map_data.background)
+	map_data = layout.data.duplicate(true)
+	art_dir = layout.resource_path.get_base_dir().path_join("art") + "/"
+	map_texture = load(art_dir + map_data.background)
 	for terrain: Dictionary in map_data.terrain:
-		terrain_textures.append(load(ART + terrain.icon))
+		terrain_textures.append(load(art_dir + terrain.icon))
 	for tiles: Array in map_data.routes.values():
 		for tile: Dictionary in tiles:
 			if not route_texture_cache.has(tile.tile):
 				route_texture_cache[tile.tile] = load(
-					ART + "sh_map_route_tiles_%s_planned_slate_64.png" % tile.tile
+					art_dir + "sh_map_route_tiles_%s_planned_slate_64.png" % tile.tile
 				)
 
 	add_label("WORLD MAP  /  GODOT 4", Vector2(24, 22), 14, GOLD)
@@ -45,7 +46,7 @@ func _ready() -> void:
 	for place: Dictionary in map_data.places:
 		var marker := Button.new()
 		marker.name = place.id.capitalize() + "Marker"
-		marker.icon = load(ART + place.icon)
+		marker.icon = load(art_dir + place.icon)
 		marker.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		marker.expand_icon = true
 		marker.add_theme_constant_override("icon_max_width", 30)

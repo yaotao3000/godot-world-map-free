@@ -1,4 +1,4 @@
-extends "res://world_map.gd"
+extends "../world_map.gd"
 
 const CAMP := "camp"
 const GATE := "gate"

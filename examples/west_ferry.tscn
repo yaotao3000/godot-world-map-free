@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="bridge_pass_map.tscn" id="1_map"]
+[ext_resource type="JSON" path="../world_map_ferry.json" id="2_layout"]
+
+[node name="WestFerryMap" instance=ExtResource("1_map")]
+layout = ExtResource("2_layout")
