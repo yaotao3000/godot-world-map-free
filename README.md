@@ -78,14 +78,14 @@ Open [`examples/bridge_pass_map.tscn`](examples/bridge_pass_map.tscn) in Godot 4
 
 Call `set_bridge_pass(owned)` on the map after it is ready whenever your game's inventory or quest state changes. The sample keeps ownership in memory for the current run. Connect your own save system if the pass should persist. The separate scene uses the free project art and keeps the original map scene available with **F5**.
 
-[Take the bridge pass and unlock East Gate in your browser](https://small-hours-assets.vercel.app/guides/godot-world-map?utm_source=github_world_map_project#world-title) · [Find the route and quest icon packs in the Black Friday sale](https://small-hours-assets.vercel.app/black-friday?utm_source=github_world_map_project)
+[Take the bridge pass and unlock East Gate in your browser](https://small-hours-assets.vercel.app/guides/godot-world-map?utm_source=github_world_map_project#world-title) · [Get the Small Hours 2D Game Start Kit for $9.90 on itch.io](https://yaotao3000.itch.io/quest-objective-icons)
 
 ## What you get
 
 Both ZIPs include a replaceable map diagram, GDScript, route JSON and 11 transparent 64 × 64 PNGs from three free samples. The basic ZIP opens the first scene. The bridge-pass ZIP includes both scenes and opens the interactive gate example.
 
 - [Read the Godot guide](https://small-hours-assets.vercel.app/guides/godot-world-map?utm_source=github_world_map_project)
-- [Browse the Small Hours Black Friday packs](https://small-hours-assets.vercel.app/black-friday?utm_source=github_world_map_project)
+- [Compare the five game icon packs and try the free samples](https://small-hours-assets.vercel.app/game-icon-bundle)
 - Exploration Map Markers — https://yaotao3000.itch.io/exploration-map-markers
 - Map Route Tiles — https://yaotao3000.itch.io/map-route-tiles
 - World Map Terrain Symbols — https://yaotao3000.itch.io/world-map-terrain-symbols
