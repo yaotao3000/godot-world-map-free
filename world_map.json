@@ -2,12 +2,12 @@
   "name": "Alder Valley",
   "width": 640,
   "height": 384,
-  "background": "alder-valley.svg",
+  "background": "valley-grid.png",
   "places": [
     {
       "id": "town",
       "name": "Alder Crossing",
-      "icon": "sh_exploration_map_markers_town_light_64.png",
+      "icon": "marker-town.png",
       "position": [96, 288],
       "status": "Current location",
       "detail": "Start here. Select Pine Camp to preview the trail north."
@@ -15,7 +15,7 @@
     {
       "id": "camp",
       "name": "Pine Camp",
-      "icon": "sh_exploration_map_markers_camp_light_64.png",
+      "icon": "marker-camp.png",
       "position": [288, 160],
       "status": "Route available",
       "detail": "Follow the old road north from Alder Crossing. The dashed trail is the selected route."
@@ -23,17 +23,17 @@
     {
       "id": "gate",
       "name": "East Gate",
-      "icon": "sh_exploration_map_markers_waypoint_light_64.png",
+      "icon": "marker-waypoint.png",
       "position": [544, 160],
       "status": "Locked",
       "detail": "Requires a bridge pass. The route stays hidden while the gate is locked."
     }
   ],
   "terrain": [
-    {"name": "Mountain ridge", "icon": "sh_world_map_terrain_symbols_mountain_ridge_light_64.png", "position": [136, 98]},
-    {"name": "Pine grove", "icon": "sh_world_map_terrain_symbols_pine_grove_light_64.png", "position": [270, 59]},
-    {"name": "Lake", "icon": "sh_world_map_terrain_symbols_lake_light_64.png", "position": [425, 272]},
-    {"name": "Dunes", "icon": "sh_world_map_terrain_symbols_dunes_light_64.png", "position": [555, 270]}
+    {"name": "Mountain ridge", "icon": "terrain-mountain.png", "position": [136, 98]},
+    {"name": "Pine grove", "icon": "terrain-pine.png", "position": [270, 59]},
+    {"name": "Lake", "icon": "terrain-lake.png", "position": [425, 272]},
+    {"name": "Dunes", "icon": "terrain-dunes.png", "position": [555, 270]}
   ],
   "routes": {
     "camp": [

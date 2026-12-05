@@ -28,7 +28,7 @@ func _ready() -> void:
 		for tile: Dictionary in tiles:
 			if not route_texture_cache.has(tile.tile):
 				route_texture_cache[tile.tile] = load(
-					art_dir + "sh_map_route_tiles_%s_planned_slate_64.png" % tile.tile
+					art_dir + "route-%s.png" % tile.tile
 				)
 
 	add_label("WORLD MAP  /  GODOT 4", Vector2(24, 22), 14, GOLD)

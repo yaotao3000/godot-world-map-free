@@ -2,11 +2,11 @@
 
 In this Godot 4.6 example, a player gets a bridge pass at Pine Camp and can then see the route to East Gate. The map listens for changes to the flag so the same scene can show the route as locked again when the player loses the pass.
 
-[Download the editable Godot project](https://github.com/yaotao3000/godot-world-map-free/releases/download/v1.0.0/small-hours-godot-bridge-pass-free-project.zip) · [Watch the 36-second demo and try it in your browser](https://small-hours-assets.vercel.app/guides/godot-world-map-bridge-pass?utm_source=github_bridge_pass_readme)
+[Download the editable Godot project](https://github.com/yaotao3000/godot-world-map-free/releases/download/v1.2.0/alder-valley-world-map-starter-1.2.0.zip) · [Try the illustrated edition in your browser](https://small-hours-assets.vercel.app/guides/godot-world-map-bridge-pass?utm_source=github_bridge_pass_readme)
 
 ## Run the bridge-pass scene
 
-1. Extract the ZIP, import `project.godot` in Godot 4.6 and press F5.
+1. Extract the ZIP and import `project.godot` in Godot 4.6. Open `examples/bridge_pass_map.tscn` and press F6.
 2. Select **East Gate**, then **Pine Camp**. Take the bridge pass.
 3. Select **East Gate** again. Five dashed route tiles appear.
 
@@ -53,6 +53,6 @@ The existing [map script](../examples/world_map_bridge_pass.gd) adds the five-ti
 
 ## Use the route tiles in your game
 
-The ZIP includes 11 example PNGs across the map, markers and route layers. [Map Route Tiles](https://yaotao3000.itch.io/map-route-tiles) adds 15 connector layouts in open and planned states, with transparent PNGs, SVG source files and atlas JSON.
+The ZIP includes four placeholder route tile shapes as 64 × 64 PNGs. [Map Route Tiles](https://yaotao3000.itch.io/map-route-tiles) adds 15 connector layouts in open and planned states, with transparent PNGs, SVG source files and atlas JSON.
 
-See [the license](../LICENSE.txt) for the included files. Small Hours used AI assistance for vector art, code and documentation.
+See [the MIT license](../LICENSE) for the included files and the [README](../README.md) for the AI disclosure.
