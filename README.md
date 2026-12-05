@@ -6,7 +6,7 @@ For finished artwork, see [Exploration Map Markers ($2.90)](https://yaotao3000.i
 
 **AI disclosure.** AI assisted the GDScript, the Python code that draws the geometric placeholders, and the documentation. The placeholder PNGs and listing icon come from deterministic drawing code. The screenshots capture the running Godot project.
 
-Download the [v1.2.0 project ZIP](https://github.com/yaotao3000/godot-world-map-free/releases/download/v1.2.0/alder-valley-world-map-starter-1.2.0.zip), extract it, and import `project.godot` in Godot 4.6.
+Download the [v1.2.1 project ZIP](https://github.com/yaotao3000/godot-world-map-free/releases/download/v1.2.1/alder-valley-world-map-starter-1.2.1.zip), extract it, and import `project.godot` in Godot 4.6.
 
 | Example | Run it in Godot 4.6 |
 | --- | --- |
@@ -95,6 +95,6 @@ The project ZIP includes three scenes, their GDScript and JSON layouts, two repl
 
 ## License
 
-The code and documentation in this edition use the [MIT license](LICENSE). The same license covers the geometric placeholders in `art/`, the icon at `docs/asset-icon.png`, and the screenshots in `docs/`. The images are ready to use. If you want to redraw the placeholders or icon, run `python3 tools/draw_placeholders.py` with Pillow installed.
+The [MIT license](LICENSE) covers this edition’s code and documentation, the geometric placeholders in `art/`, the drawing code in `tools/draw_placeholders.py`, the listing icon at `docs/asset-icon.png`, and the screenshots in `docs/`. The images are ready to use. If you want to redraw the placeholders or icon, run `python3 tools/draw_placeholders.py` with Pillow installed.
 
-The MIT license described here applies to the v1.2.0 edition. The earlier GitHub release and the illustrated itch download have their own licenses.
+This MIT license applies to the open-source edition introduced in v1.2.0. The v1.1.0 GitHub release and the illustrated itch download have their own licenses.
