@@ -2,7 +2,7 @@
 
 Alder Valley World Map Starter is a runnable, MIT-licensed Godot 4.6 example with geometric placeholder art. Select a map marker, preview a route, and take a bridge pass to unlock East Gate. The GDScript example shows how a quest or inventory flag controls the route.
 
-For finished artwork, see [Exploration Map Markers ($2.90)](https://yaotao3000.itch.io/exploration-map-markers) for illustrated icons or the [Small Hours 2D Game Start Kit ($9.90)](https://yaotao3000.itch.io/quest-objective-icons) for a complete playable example with map art, rooms, and a persistent checkpoint.
+For finished artwork, see [Exploration Map Markers ($2.90)](https://yaotao3000.itch.io/exploration-map-markers) for illustrated icons or the [Small Hours 2D Game Start Kit ($4.14 during the launch sale, $6.90 regular)](https://yaotao3000.itch.io/quest-objective-icons) for a complete playable example with map art, rooms, and a persistent checkpoint. [Get all eight systems for $14.90](https://itch.io/s/230500/small-hours-godot-46-systems-launch-sale) through Dec 19 at 16:00 UTC (Dec 20 at 00:00 Beijing time).
 
 **AI disclosure.** AI assisted the GDScript, the Python code that draws the geometric placeholders, and the documentation. The placeholder PNGs and listing icon come from deterministic drawing code. The screenshots capture the running Godot project.
 
